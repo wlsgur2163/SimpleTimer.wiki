@@ -1,0 +1,14 @@
+-----
+# 프로젝트
+- 간단한 스톱워치에 알림기능을 부여
+
+## 커밋 시기
+- 2021-04-28 마지막 커밋 후 push
+
+### 추가한 코드 목록
+* JOptionPane.showMessageDiaLog : J프레임을 이용한 알림창 메시지가 뜨도록 설정**
+* JOptionPane.showConfirmDiaLog : J프레임을 이용한 질문창 메시지가 뜨도록 설정**
+
+#### 문서 링크
+(https://github.com/wlsgur2163/SimpleTimer)
+
