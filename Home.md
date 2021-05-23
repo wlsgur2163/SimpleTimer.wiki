@@ -1,1 +1,1 @@
-Welcome to the SimpleTimer wiki!
+Welcome to the newSimpleTimer wiki!
