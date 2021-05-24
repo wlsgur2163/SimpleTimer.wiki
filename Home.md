@@ -13,4 +13,5 @@
 ### 시간을 증감소 하되, 5분/초를 증가 시킬 수 있도록 하는 버튼 추가
 #### 5분 단위의 시간을 증가 시킬 수 있도록 하는 버튼 추가(광범위한 시간을 측정할 때 용이)
 
-##### github link : https://github.com/wlsgur2163/SimpleTimer.git
+##### github 링크 : https://github.com/wlsgur2163/SimpleTimer.git
+##### 참고 링크 : https://github.com/wlsgur2163/SimpleTimerApp.git
